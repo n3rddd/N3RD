@@ -1,6 +1,7 @@
 {
-"spider":"./N3RD/J/lem1201.jar;md5;82121676C5511F098A1715242366A439",
+"spider":"./N3RD/J/lem1202.jar;md5;78A10B371A368EAA289207B9E24F84F1",
 
+//"spider":"./N3RD/J/lem1201.jar;md5;82121676C5511F098A1715242366A439",
 //"spider":"./N3RD/J/lem1130.jar;md5;AB4F1789B08AD1F7DA458C7574943E4C",
 //"spider":"./N3RD/J/lem1128.jar;md5;084AA74BB289070F16500CC54AD1AA2F",
 
@@ -154,6 +155,7 @@
 {"key":"csp_AppRJ","name":"雷蒙影视 | ⚡秒播(SP)","type":3,"api":"csp_AppRJ","searchable":1,"quickSearch":1,"timeout":12,"ext":{"site":"http://v.rbotv.cn","danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"csp_Symx","name":"雷蒙影视 | 🌿木兮(SP)","type":3,"api":"csp_Symx","searchable":1,"quickSearch":1,"filterable":1,"ext":{"site":"https://film.symx.club","danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"csp_KanJuMe","name":"雷蒙影视 | 🌍世界(SP)","type":3,"api":"csp_KanJuMe","searchable":1,"quickSearch":1,"filterable":1,"ext":{"danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
+{"key":"csp_Mhdy","name":"雷蒙影视 | 🎬猎手(SP)","type":3,"api":"csp_Mhdy","searchable":1,"quickSearch":1,"filterable":1,"timeout":20,"ext":""},
 {"key":"csp_Mahua","name":"雷蒙影视 | 🍡麻花(SP)","type":3,"api":"csp_Mahua","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"csp_YunYun","name":"雷蒙影视 | 💠云韵(SP)","type":3,"api":"csp_YunYun","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"csp_DongPianDi","name":"雷蒙影视 | 📼懂片(SP)","type":3,"api":"csp_DongPianDi","searchable":1,"quickSearch":1,"filterable":1},
@@ -161,6 +163,8 @@
 {"key":"csp_ShanJu","name":"雷蒙影视 | ⚡闪剧(SP)","type":3,"api":"csp_ShanJu","searchable":1,"quickSearch":1,"filterable":0,"timeout":15,"ext":{}},
 {"key":"csp_Gz360","name":"雷蒙影视 | 🌻瓜子(SP)","type":3,"api":"csp_Gz360","searchable":1,"quickSearch":0,"timeout":12,"ext":{"danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"csp_YunDuo","name":"雷蒙影视 | 🦢大鹅(SP)","type":3,"api":"csp_YunDuo","searchable":1,"quickSearch":1,"filterable":1,"ext":{"host":"https://323433ssdfd.top","finger":"WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2","aid":"com.web.player","sk":"WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1","client":"8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a","sign":"ddtvf65f3a83d6d9ad6f","danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
+{"key":"csp_HanJuTV","name":"雷蒙影视 | 🇰🇷韩剧(SP)","type":3,"api":"csp_HanJuTV","searchable":1,"quickSearch":1,"timeout":12,"ext":{"url":"https://hxqapi.hiyun.tv"}},
+{"key":"csp_JpysXM","name":"雷蒙影视 | 🥇金牌(SP)","type":3,"api":"csp_JpysXM","searchable":1,"quickSearch":1,"filterable":1,"ext":{"site":"https://yvyeigh.com","danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"csp_XiFanAcg","name":"雷蒙影视 | 🥣稀饭(SP)","type":3,"api":"csp_XiFanAcg","searchable":1,"quickSearch":1,"filterable":1,"ext":{"email":"","password":""}},
 {"key":"csp_Dmghg","name":"雷蒙影视 | 🚩共和(SP)","type":3,"api":"csp_Dmghg","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"csp_Ciyuancheng","name":"雷蒙影视 | 🧚次元(SP)","type":3,"api":"csp_Ciyuancheng","searchable":1,"quickSearch":1,"filterable":1,"ext":{"username":"","password":"","danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
