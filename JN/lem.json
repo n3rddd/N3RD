@@ -1,6 +1,7 @@
 {
-"spider":"./N3RD/J/lem1202.jar;md5;78A10B371A368EAA289207B9E24F84F1",
+"spider":"./N3RD/J/lem1203.jar;md5;2CF506E38242C0F3E783A77CD3430AAF",
 
+//"spider":"./N3RD/J/lem1202.jar;md5;78A10B371A368EAA289207B9E24F84F1",
 //"spider":"./N3RD/J/lem1201.jar;md5;82121676C5511F098A1715242366A439",
 //"spider":"./N3RD/J/lem1130.jar;md5;AB4F1789B08AD1F7DA458C7574943E4C",
 //"spider":"./N3RD/J/lem1128.jar;md5;084AA74BB289070F16500CC54AD1AA2F",
@@ -73,9 +74,9 @@
 {"key":"csp_AppTTGuard_热播","name":"雷蒙影视 | 📺热播(SP)","type":3,"api":"csp_AppTTGuard","timeout":10,"playerType":2,"searchable":1,"quickSearch":1,"changeable":1,"ext":"uqGL1bNENExT7/hGxpSE5qU="},
 {"key":"csp_FyGuard","name":"雷蒙影视 | ☁️风云(SP)","type":3,"api":"csp_FyGuard","ext":{"type":"video","name":"Fy"},"quickSearch":1,"searchable":1,"changeable":1},
 {"key":"csp_JPJGuard","name":"雷蒙影视 | 🥝荐片(SP)","type":3,"api":"csp_JPJGuard","timeout":10,"playerType":2,"searchable":1,"quickSearch":1,"changeable":0},
-{"key":"csp_AueteGuard","name":"雷蒙影视 | 🏝奥特(SP)","type": 3,"api":"csp_AueteGuard","timeout":10,"searchable":1,"quickSearch":1,"changeable":1},
-{"key":"csp_SixVGuard","name":"雷蒙影视 | 🧲6V电影网(SP)","type":3,"api":"csp_SixVGuard","timeout":10,"searchable":1,"quickSearch":1,"filterable":1,"ext":"http://www.xb6v.com/"},
+{"key":"csp_PianDiGuard","name":"雷蒙影视 | 🏝皮蛋(SP)","type":3,"api":"csp_PianDiGuard","timeout":10,"searchable":1,"quickSearch":1,"changeable":1},
 {"key":"csp_AiDjGuard","name":"雷蒙影视 | ❤️短剧(SP)","type":3,"api":"csp_AiDjGuard","ext":{"type":"video","name":"短剧","danMu":false},"indexs":0,"quickSearch":1,"searchable":1,"changeable":0},
+{"key":"csp_SixVGuard","name":"雷蒙影视 | 🧲6V电影网(SP)","type":3,"api":"csp_SixVGuard","timeout":10,"searchable":1,"quickSearch":1,"filterable":1,"ext":"http://www.xb6v.com/"},
 {"key":"csp_Uvod","name":"雷蒙影视 | 💎优视频(SP)","type":3,"api":"csp_Uvod","searchable":1,"quickSearch":1,"changeable":1},
 {"key":"csp_PTT","name":"雷蒙影视 | 🎈PTT(SP)","type":3,"api":"csp_PTT","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"csp_Dm84Guard","name":"雷蒙影视 | 🐾动漫巴士(SP)","type":3,"api":"csp_Dm84Guard","timeout":10,"playerType":2,"searchable":1,"quickSearch":1,"filterable":1},  
