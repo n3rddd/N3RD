@@ -1,6 +1,7 @@
 {
-"spider":"./N3RD/J/lem1204.jar;md5;0A4E2352C8641CAC09E518D1810C0986",
+"spider":"./N3RD/J/lem1205.jar;md5;A2136D5D89D9C24526C6A864CD5327F1",
 
+//"spider":"./N3RD/J/lem1204.jar;md5;0A4E2352C8641CAC09E518D1810C0986",
 //"spider":"./N3RD/J/lem1203.jar;md5;2CF506E38242C0F3E783A77CD3430AAF",
 //"spider":"./N3RD/J/lem1202.jar;md5;78A10B371A368EAA289207B9E24F84F1",
 //"spider":"./N3RD/J/lem1201.jar;md5;82121676C5511F098A1715242366A439",
@@ -93,7 +94,7 @@
 {"key":"csp_HgdhAmns","name":"雷蒙影视 | 🔥短剧(SP)","type":3,"api":"csp_HgdhAmns","searchable":1,"quickSearch":1,"changeable":0,"genre":"shortdrama","ext":"Hgdh"},
 {"key":"csp_XxxgAmns","name":"雷蒙影视 | 🔥经典(SP)","type":3,"api":"csp_XxxgAmns","searchable":0,"quickSearch":0,"changeable":0,"ext":"Xxxg"},
 {"key":"csp_AppPtbAmns_橘汁","name":"雷蒙影视 | 🍿橘汁(SP)","type":3,"api":"csp_AppPtbAmns","searchable":1,"quickSearch":1,"changeable":1,"ext":"Juzhi"},
-{"key":"csp_AppPtbAmns_苹果","name":"雷蒙影视 | 🍿苹果(SP)","type":3,"api":"csp_AppPtbAmns","searchable":1,"quickSearch":1,"changeable":1,"ext":"Xpguo"},
+{"key":"csp_AppMqAmns","name":"雷蒙影视 | 🍿梦栖(SP)","type":3,"api":"csp_AppMqAmns","searchable":1,"quickSearch":1,"changeable":1},
 {"key":"csp_AppV7Amns_师兄","name":"雷蒙影视 | 📦师兄(SP)","type":3,"api":"csp_AppV7Amns","searchable":1,"quickSearch":1,"changeable":1,"ext":"AppV7Dsx"},
 {"key":"csp_AppV7Amns_粉猪","name":"雷蒙影视 | 📦粉猪(SP)","type":3,"api":"csp_AppV7Amns","searchable":1,"quickSearch":1,"changeable":1,"ext":"AppV7Fz"},
 {"key":"csp_AppV7Amns_咸鱼","name":"雷蒙影视 | 📦咸鱼(SP)","type":3,"api":"csp_AppV7Amns","searchable":1,"quickSearch":1,"changeable":1,"ext":"AppV7Xy"},
@@ -122,6 +123,7 @@
 {"key":"csp_WgdjAmns","name":"雷蒙影视 | 📽️围观(SP)","type":3,"api":"csp_WgdjAmns","searchable":1,"quickSearch":1,"changeable":1,"genre":"shortdrama"},
 {"key":"csp_QmdjAmns","name":"雷蒙影视 | 📽️喵喵(SP)","type":3,"api":"csp_QmdjAmns","searchable":1,"quickSearch":1,"changeable":1,"genre":"shortdrama"},
 {"key":"csp_XydjAmns","name":"雷蒙影视 | 📽️星星(SP)","type":3,"api":"csp_XydjAmns","searchable":1,"quickSearch":1,"changeable":1,"genre":"shortdrama"},
+{"key":"csp_AppPtbAmns_苹果","name":"雷蒙影视 | 🔆苹果(SP)","type":3,"api":"csp_AppPtbAmns","searchable":1,"quickSearch":1,"changeable":1,"ext":"Xpguo"},
 {"key":"csp_RbysAmns","name":"雷蒙影视 | 🔆热播(SP)","type":3,"api":"csp_RbysAmns","searchable":1,"quickSearch":1,"changeable":1,"ext":"Rbys"},
 {"key":"csp_DubkAmns","name":"雷蒙影视 | 🔆杜北(SP)","type":3,"api":"csp_DubkAmns","searchable":1,"quickSearch":1,"changeable":1,"ext":"Dubk"},
 {"key":"csp_JPianAmns","name":"雷蒙影视 | 🔆荐片(SP)","type":3,"api":"csp_JPianAmns","searchable":1,"quickSearch":1,"changeable":1,"ext":"JPian"},
