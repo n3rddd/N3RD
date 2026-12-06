@@ -40,7 +40,7 @@
 {"key":"csp_DouDouGuard","name":"雷蒙影视 | 📡豆瓣片单(SP)","type":3,"api":"csp_DouDouGuard","searchable":0},
 {"key":"drjs_豆瓣推荐","name":"雷蒙影视 | 📡豆瓣推荐(DRPY)","type":3,"api":"./dr_py/libs/drpy2.min.js","searchable":0,"quickSearch":0,"filterable":0,"ext":"./dr_py/js/豆瓣[官].js"},
 {"key":"csp_YGPGuard","name":"雷蒙影视 | 🎞预告片(SP)","type":3,"api":"csp_YGPGuard","searchable":0,"quickSearch":0,"changeable":0},
-{"key":"csp_MusicGuard","name":"雷蒙影视 | 🎙️易听音乐(SP)","type":3,"api":"csp_MusicGuard","style":{"type":"rect","ratio":1},"playerType":2,"searchable":1,"quickSearch":0,"changeable":0},
+{"key":"csp_MusicGuard","name":"雷蒙影视 | 🎙️易听音乐(SP)","type":3,"api":"csp_MusicGuard","style":{"type":"rect","ratio":1},"searchable":0,"quickSearch":0,"changeable":0},
 {"key":"drjs_雷蒙资源","name":"雷蒙影视 | 😎雷蒙资源","type":3,"api":"./dr_py/libs/drpy2.min.js","ext":"./dr_py/js/雷蒙资源.js?type=url&params=http://tv.850930.xyz/雷蒙资源静态.json$1"},
 {"key":"drjs_雷蒙直播","name":"雷蒙影视 | 🤠雷蒙直播","type":3,"api":"./dr_py/libs/drpy2.min.js","ext":"./dr_py/js/雷蒙直播.js?type=url&params=https://cors.isteed.cc/https://raw.githubusercontent.com/n3rddd/N3RD/master/JN/dr_py/json/live2cms.json"},
 {"key":"lfjs_电视直播","name":"雷蒙影视 | 📺电视直播","type":3,"searchable":0,"quickSearch":1,"filterable":1,"changeable":1,"api":"./dr_py/js/lf_live10_min-output.js","ext":"./dr_py/json/lf_live.json"},
@@ -84,7 +84,6 @@
 {"key":"csp_DoubaoGuard","name":"雷蒙影视 | 🏀多多看球(SP)","type":3,"api":"csp_DoubaoGuard","searchable":0,"quickSearch":0,"changeable":0,"style":{"type":"list"}},
 {"key":"csp_LiveGzGuard","name":"雷蒙影视 | 🏐吃瓜看球(SP)","type":3,"api":"csp_LiveGzGuard","searchable":0,"quickSearch":0,"changeable":0,"style":{"type":"list"}},
 {"key":"csp_AllliveGuard","name":"雷蒙影视 | 🎮一直播(SP)","type":3,"api":"csp_AllliveGuard","style":{"type":"rect","ratio":1.597},"timeout":15,"playerType":"2","searchable": 0,"quickSearch": 0,"changeable":0,"ext":"uqGL1fpJNAUN8ORQgIPD+b6l+CzC2t8="},
-{"key":"csp_MusicGuard","name":"雷蒙影视 | 🎙️易听(SP)","type":3,"api":"csp_MusicGuard","style":{"type":"rect","ratio":1},"searchable":0,"quickSearch":0,"changeable":0},
 {"key":"csp_YueTingGuard","name":"雷蒙影视 | 🎧听书(SP)","type":3,"api":"csp_YueTingGuard","style":{"type":"rect","ratio":1},"searchable":0,"quickSearch":0,"changeable":0},
 
 // ⇩⇩ AW SPIDER ⇩⇩ 
