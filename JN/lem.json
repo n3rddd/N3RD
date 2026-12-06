@@ -334,17 +334,6 @@
 {"key":"js_火猫","name":"雷蒙影视 | 🍥火猫(NOX)","type":3,"api":"./dr_py/libs/appnox.min.js","ext":{"host":"https://jp5.ggtvb.cc","signature":"11:05:5B:0E:DD:14:6A:96:38:28:CB:29:7D:5F:04:57:3F:D6:EC:6A:C4:54:4F:4D:44:72:0A:C1:8E:DD:A9:58","package":"cc.xzsc.user","verCode":"12","verName":"5.2","deviceId":"ee0b3ae17bbf6218"}},
 {"key":"js_星影","name":"雷蒙影视 | 🍥星影(NOX)","type":3,"api":"./dr_py/libs/appnox.min.js","ext":{"host":"http://110.81.153.7:8081","signature":"65:10:73:C4:52:FE:2D:8B:88:76:C2:17:83:C1:D3:6B:E3:2D:E0:40:F4:49:05:92:02:AA:DF:C3:12:78:1C:0C","package":"com.asxkkc.jbz","verCode":"5","verName":"1.3.9","deviceId":"ee0b3ae17bbf6218"}},
 {"key":"js_回响","name":"雷蒙影视 | 🍥回响(NOX)","type":3,"api":"./dr_py/libs/appnox.min.js","ext":{"host":"http://110.42.37.69:8080","signature":"EB:19:FD:A7:8F:67:99:CD:6C:F0:6F:A4:72:3F:7A:C7:E9:2E:95:79:6F:5B:60:EA:CD:D8:05:CF:3E:06:D9:71","package":"com.recall.app","verCode":"22","verName":"2.2.0","deviceId":"ee0b3ae17bbf6218"}},
-
-
-// ⇩⇩ T4 ⇩⇩ 
-{"key":"T4_央视","name":"雷蒙影视 | 4️⃣央视(T4)","type":4,"api":"https://catbox.n13.club/t9/cntv.php"},
-{"key":"T4_豆瓣","name":"雷蒙影视 | 4️⃣豆瓣(T4)","type":4,"api":"https://catbox.n13.club/t9/douban.php"},
-{"key":"T4_预告","name":"雷蒙影视 | 4️⃣预告(T4)","type":4,"api":"https://catbox.n13.club/t9/yugaopian.php"},
-{"key":"T4_采集","name":"雷蒙影视 | 4️⃣采集(T4)","type":4,"api":"https://catbox.n13.club/t9/caiji.php"},
-{"key":"T4_糖豆","name":"雷蒙影视 | 4️⃣糖豆(T4)","type":4,"api":"https://catbox.n13.club/t9/tangdou.php"},
-{"key":"T4_蜻蜓","name":"雷蒙影视 | 4️⃣蜻蜓(T4)","type":4,"api":"https://catbox.n13.club/t9/qingting.php"},
-{"key":"T4_博看","name":"雷蒙影视 | 4️⃣博看(T4)","type":4,"api":"https://catbox.n13.club/t9/bookan.php"},
-{"key":"T4_企鹅体育","name":"雷蒙影视 | 4️⃣企鹅体育(T4)","type":4,"api":"https://catbox.n13.club/t9/qietiyu.php"},
  
  
 // ⇩⇩ 采集 ⇩⇩ 
