@@ -1,6 +1,7 @@
 {
-"spider":"./N3RD/J/lem1207.jar;md5;A0F87E9DEF2C5BAA3112B6C0FA5C5AEF",
+"spider":"./N3RD/J/lem1209.jar;md5;FB0062578091E40B491993EBB41448CE",
 
+//"spider":"./N3RD/J/lem1207.jar;md5;A0F87E9DEF2C5BAA3112B6C0FA5C5AEF",
 //"spider":"./N3RD/J/lem1206.jar;md5;C666142184C7C308230C14281CFCAED6",
 //"spider":"./N3RD/J/lem1205.jar;md5;A2136D5D89D9C24526C6A864CD5327F1",
 //"spider":"./N3RD/J/lem1204.jar;md5;0A4E2352C8641CAC09E518D1810C0986",
@@ -145,6 +146,7 @@
 {"key":"csp_QTfmAmns","name":"雷蒙影视 | 🎸蜻蜓(SP)","type":3,"api":"csp_QTfmAmns","searchable":1,"quickSearch":1,"changeable":1,"genre":"music"},
 
 // ⇩⇩ XM SPIDER ⇩⇩ 
+{"key":"csp_HetunManju","name":"雷蒙影视 | 🐡河豚(SP)","type":3,"api":"csp_HetunManju","group":"短剧","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"csp_HongGuo","name":"雷蒙影视 | 🍒红果(SP)","type":3,"api":"csp_HongGuo","searchable":1,"quickSearch":0,"filterable":1,"ext":{"danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"csp_JingCai","name":"雷蒙影视 | 🍒精彩(SP)","type":3,"api":"csp_JingCai","searchable":1,"quickSearch":0,"filterable":1,"ext":{"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"csp_AppV7_小猪","name":"雷蒙影视 | 🐷小猪(SP)","type":3,"api":"csp_AppV7","searchable":1,"quickSearch":1,"filterable":1,"ext":"AppV7Fz"},
