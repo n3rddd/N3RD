@@ -1,5 +1,5 @@
 {
-"spider":"./N3RD/J/lem1210.jar;md5;1A5B8FD8A37565E05314F2191DF7FD9C",
+"spider":"./N3RD/J/lem1214.jar;md5;D557B21A9EBFC081D85900D7848A601D",
 
 //"spider":"./N3RD/J/lem1209.jar;md5;FB0062578091E40B491993EBB41448CE",
 //"spider":"./N3RD/J/lem1207.jar;md5;A0F87E9DEF2C5BAA3112B6C0FA5C5AEF",
@@ -133,6 +133,7 @@
 {"key":"csp_FeiqLiveAmns","name":"雷蒙影视 | 🏆飞球(SP)","type":3,"api":"csp_FeiqLiveAmns","searchable":1,"quickSearch":1,"changeable":1},
 {"key":"csp_BbkqLiveAmns","name":"雷蒙影视 | 🏆88(SP)","type":3,"api":"csp_BbkqLiveAmns","searchable":1,"quickSearch":1,"changeable":1,"ext":"BbkqLive"},
 {"key":"csp_KafLiveAmns","name":"雷蒙影视 | 🏆咖啡(SP)","type":3,"api":"csp_KafLiveAmns","searchable":0,"quickSearch":0,"changeable":1},
+{"key":"csp_BiliYsAmns","name":"雷蒙影视 | 🎉影视(SP)","type":3,"api":"csp_BiliYsAmns","searchable":1,"quickSearch":1,"changeable":1},
 {"key":"csp_TSaowuAmns","name":"雷蒙影视 | 📖听听(SP)","type":3,"api":"csp_TSaowuAmns","searchable":1,"quickSearch":1,"changeable":1},
 {"key":"csp_TStyAmns","name":"雷蒙影视 | 📖听书(SP)","type":3,"api":"csp_TStyAmns","searchable":1,"quickSearch":1,"changeable":1},
 {"key":"csp_TStzgAmns","name":"雷蒙影视 | 📖书书(SP)","type":3,"api":"csp_TStzgAmns","searchable":1,"quickSearch":1,"changeable":1},
