@@ -1,10 +1,10 @@
 {
-"spider":"./N3RD/J/lem1215.jar;md5;0246C9BE60987CF9A3058048F78FF7E8",
+"spider":"./N3RD/J/lem1216.jar;md5;C061948BF7E2BA933CAD6C51C7C741CB",
+
+//"spider":"./N3RD/J/lem1215.jar;md5;0246C9BE60987CF9A3058048F78FF7E8",
 //"spider":"./N3RD/J/lem1214.jar;md5;D557B21A9EBFC081D85900D7848A601D",
 //"spider":"./N3RD/J/lem1210.jar;md5;1A5B8FD8A37565E05314F2191DF7FD9C",
 //"spider":"./N3RD/J/lem1209.jar;md5;FB0062578091E40B491993EBB41448CE",
-//"spider":"./N3RD/J/lem1207.jar;md5;A0F87E9DEF2C5BAA3112B6C0FA5C5AEF",
-
 
 "logo":"./N3RD/W/ICONSGIF.gif",
 
@@ -114,6 +114,7 @@
 {"key":"csp_CzzyAmns","name":"雷蒙影视 | 🛸厂长(SP)","type":3,"api":"csp_CzzyAmns","searchable":1,"quickSearch":1,"changeable":1,"ext":"Czzy"},
 {"key":"csp_LibvioAmns","name":"雷蒙影视 | 🛸LBV(SP)","type":3,"api":"csp_LibvioAmns","searchable":1,"quickSearch":1,"changeable":1,"ext":"Libvio"},
 {"key":"csp_HgggAmns_Dj","name":"雷蒙影视 | 📽️短剧(SP)","type":3,"api":"csp_HgggAmns","searchable":0,"quickSearch":0,"changeable":0,"ext":"DjHggg","genre":"shortdrama"},
+{"key":"csp_XfdjAmns","name":"雷蒙影视 | 📽️欢喜(SP)","type":3,"api":"csp_XfdjAmns","searchable":1,"quickSearch":1,"changeable":1,"genre":"shortdrama"},
 {"key":"csp_HHkkAmns","name":"雷蒙影视 | 📽️豪堪(SP)","type":3,"api":"csp_HHkkAmns","searchable":1,"quickSearch":0,"changeable":0,"genre":"shortdrama"},
 {"key":"csp_HemaAmns","name":"雷蒙影视 | 📽️盒马(SP)","type":3,"api":"csp_HemaAmns","searchable":1,"quickSearch":1,"changeable":1,"genre":"shortdrama"},
 {"key":"csp_BddjAmns","name":"雷蒙影视 | 📽️拜拜(SP)","type":3,"api":"csp_BddjAmns","searchable":1,"quickSearch":1,"changeable":1,"genre":"shortdrama"},
