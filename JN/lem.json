@@ -49,7 +49,7 @@
 // ⇩⇩ Lem缝合包 ⇩⇩ 
 {"key":"csp_GuaziAmns","name":"雷蒙影视 | ⭐瓜子(SP)","type":3,"api":"csp_GuaziAmns","searchable":1,"quickSearch":1,"changeable":0,"ext":"Guazi"},
 {"key":"csp_AppgzGuard","name":"雷蒙影视 | 👀瓜子(SP)","type":3,"api":"csp_AppgzGuard","timeout":15,"playerType":"2","searchable":1,"quickSearch":1,"changeable":1},
-{"key":"py_瓜子影视","name":"雷蒙影视 | 🌱瓜子(PY)","type":3,"api":"./PY/app/瓜子影视.py"},
+{"key":"csp_GuaZi","name":"雷蒙影视 | 🌻瓜子(SP)","type":3,"api":"csp_GuaZi","searchable":1,"quickSearch":0,"timeout":12,"ext":{"danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"drjs_荐片","name":"雷蒙影视 | 🏆荐片(DRPY)","type":3,"api":"./dr_py/libs/drpy2.min.js","ext":"./EXT/JS/荐片.js"},
 {"key":"csp_IkanBot","name":"雷蒙影视 | 🤖爱看机器人(SP)","type":3,"api":"csp_IkanBot","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"drjs_爱看机器人","name":"雷蒙影视 | 🤖爱看机器人(DRPY)","type":3,"api":"./dr_py/libs/drpy2.min.js","ext":"./EXT/JS/ikanbot2.js"},
@@ -161,7 +161,6 @@
 {"key":"csp_DongPianDi","name":"雷蒙影视 | 📼懂片(SP)","type":3,"api":"csp_DongPianDi","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"csp_Gulu","name":"雷蒙影视 | 🌀咕噜(SP)","type":3,"api":"csp_Gulu","searchable":1,"quickSearch":1,"filterable":1,"ext":{"danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"csp_ShanJu","name":"雷蒙影视 | ⚡闪剧(SP)","type":3,"api":"csp_ShanJu","searchable":1,"quickSearch":1,"filterable":0,"timeout":15,"ext":{}},
-{"key":"csp_GuaZi","name":"雷蒙影视 | 🌻瓜子(SP)","type":3,"api":"csp_GuaZi","searchable":1,"quickSearch":0,"timeout":12,"ext":{"danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"csp_YunDuo","name":"雷蒙影视 | 🦢大鹅(SP)","type":3,"api":"csp_YunDuo","searchable":1,"quickSearch":1,"filterable":1,"ext":{"host":"https://323433ssdfd.top","finger":"WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2","aid":"com.web.player","sk":"WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1","client":"8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a","sign":"ddtvf65f3a83d6d9ad6f","danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"csp_HanJuTV","name":"雷蒙影视 | 🇰🇷韩剧(SP)","type":3,"api":"csp_HanJuTV","searchable":1,"quickSearch":1,"timeout":12,"ext":{"url":"https://hxqapi.hiyun.tv"}},
 {"key":"csp_Jpys","name":"雷蒙影视 | 🌏金牌(SP)","type":3,"api":"csp_Jpys","searchable":1,"quickSearch":1,"filterable":1,"ext":{"site":"https://yvyeigh.com","danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
