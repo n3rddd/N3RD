@@ -1,10 +1,10 @@
 {
-"spider":"./N3RD/J/lem1225.jar;md5;6C8E88C29D7AFAAA870F8D6228DAE463",
+"spider":"./N3RD/J/lem1228.jar;md5;92DB3E8731245B4015D01E0E350B4B49",
 
+//"spider":"./N3RD/J/lem1225.jar;md5;6C8E88C29D7AFAAA870F8D6228DAE463",
 //"spider":"./N3RD/J/lem1224.jar;md5;D274A2EFD873AFD12CD0A4BCA8247AE3",
 //"spider":"./N3RD/J/lem1223.jar;md5;6F5D7E9AD155951BC58110C28C05A88F",
 //"spider":"./N3RD/J/lem1221.jar;md5;9EC9998554EE75A44CABD39F1DD0DA96",
-//"spider":"./N3RD/J/lem1220.jar;md5;3C8BBB71885C6DE2DD6BF62386840D04",
 
 "logo":"./N3RD/W/ICONSGIF.gif",
 
@@ -140,8 +140,6 @@
 {"key":"csp_HetunManju","name":"雷蒙影视 | 🐡河豚(SP)","type":3,"api":"csp_HetunManju","group":"短剧","searchable":1,"quickSearch":1,"filterable":1},
 {"key":"csp_HongGuo","name":"雷蒙影视 | 🍒红果(SP)","type":3,"api":"csp_HongGuo","searchable":1,"quickSearch":0,"filterable":1,"ext":{"danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"csp_JingCai","name":"雷蒙影视 | 🍒精彩(SP)","type":3,"api":"csp_JingCai","searchable":1,"quickSearch":0,"filterable":1,"ext":{"danmu_api":"https://dm.211.li/nonay"}},
-{"key":"csp_AppV7_小猪","name":"雷蒙影视 | 🐷小猪(SP)","type":3,"api":"csp_AppV7","searchable":1,"quickSearch":1,"filterable":1,"ext":"AppV7Fz"},
-{"key":"csp_AppV7_追剧","name":"雷蒙影视 | 📺追剧(SP)","type":3,"api":"csp_AppV7","searchable":1,"quickSearch":1,"filterable":1,"ext":"AppV7Zjdr"},
 {"key":"csp_DaShiXiong","name":"雷蒙影视 | 📦师兄(SP)","type":3,"api":"csp_DaShiXiong","searchable":1,"quickSearch":1,"filterable":1,"ext":""},
 {"key":"csp_MaiTian","name":"雷蒙影视 | 🌾麦田(SP)","type":3,"api":"csp_MaiTian","searchable":1,"quickSearch":1,"filterable":1,"changeable":0},
 {"key":"csp_Mtq","name":"雷蒙影视 | 🍊蒙太(SP)","type":3,"api":"csp_Mtq","searchable":1,"quickSearch":0,"filterable":1,"ext":{"hide_unplayable":false}},
