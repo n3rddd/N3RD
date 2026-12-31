@@ -1,10 +1,10 @@
 {
-"spider":"./N3RD/J/lem1230.jar;md5;0D8461B1D0FAC408F8C3D768D833870E",
+"spider":"./N3RD/J/lem1231.jar;md5;4C614FD4E3542BC2EF50346890A4B217",
 
+//"spider":"./N3RD/J/lem1230.jar;md5;0D8461B1D0FAC408F8C3D768D833870E",
 //"spider":"./N3RD/J/lem1229.jar;md5;205C5E1AA8A2D411F0DC780F80B4B049",
 //"spider":"./N3RD/J/lem1228.jar;md5;92DB3E8731245B4015D01E0E350B4B49",
 //"spider":"./N3RD/J/lem1225.jar;md5;6C8E88C29D7AFAAA870F8D6228DAE463",
-//"spider":"./N3RD/J/lem1224.jar;md5;D274A2EFD873AFD12CD0A4BCA8247AE3",
 
 "logo":"./N3RD/W/ICONSGIF.gif",
 
@@ -170,6 +170,7 @@
 {"key":"csp_AppDramaV5_苹果","name":"雷蒙影视 | 🍏苹果(SP)","type":3,"api":"csp_AppDramaV5","searchable":1,"quickSearch":1,"filterable":1,"ext":{"appName":"小苹果","commonKey":"ed5fdsgucxumegqa","publicKey":"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCduNEnfxGaLuQRk5ABzXHhPV43zi00sCHjLo8BYc+Wi6xXm2b4v0i28Sq4WlNCKhseft9fz8kO/qLr6/022o1RcuOU7e4GFL3U9WnNODwRBYSYWd+K8nqpI/tAUDmZEBGRWqjrc7x6aMl3A+xpnWkLbPCLsuhbuuUE3tv09oeOpwIDAQAB","dataKey":"S0VNDTJHOFHHCNMRAW5IV2TOS2PBPQ==","dataIv":"OC1A06E197EF10CF3F6058CA7A803B5E","pkg":"com.juechufsh.android.xpg1","host":"","site":"https://xpgandroid03-1372779881.cos.ap-beijing.myqcloud.com/app_xpg_android.txt","version":"1.0.0.3","decrypt":"1","danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"csp_AppDrama_橘汁","name":"雷蒙影视 | 🍊橘汁(SP)","type":3,"api":"csp_AppDrama","searchable":1,"quickSearch":1,"filterable":0,"ext":{"appName":"橘汁","commonKey":"ed5fdsgucxumegqa","publicKey":"MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCr8SzZhjYy+rsya1K09t8d2K50pWFoBkgUqMpKOiW+3IEVKd4eTdvg9RSOjQ82kypL6R9BnsmrS1V8s4PVDwjQbUtYhTPPC9Hz16qY7rpD6m0d2vr09/UpWQ5uOy9PR0QTrsioveZ+DIe9jc3C+zBCu/kZSY/R8stwJoiitki3gwIDAQAB","dataKey":"ZU1DSFFWNENKMDYXVUQRN0ZJDUC4PQ==","dataIv":"OC1A06E197EF10CF3F6058CA7A803B5E","pkg":"com.asjdhjhd.mgd.p3","host":"","site":"https://1848463092.cdn.123clouddisk.com/1848463092/cct/az.txt","version":"3.0.7.0","decrypt":"1"}},
 {"key":"csp_JianpianXM","name":"雷蒙影视 | 🎯荐片(SP)","type":3,"api":"csp_JianpianXM","searchable":1,"quickSearch":0,"timeout":15,"changeable":0,"style":{"type":"rect","ratio":1.333},"ext":{"site":"https://api.ztcgi.com","danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
+{"key":"csp_YueTing","name":"雷蒙影视 | 🎧悦听(SP)","type":3,"api":"csp_YueTing","searchable":1,"quickSearch":1,"filterable":0,"style":{"type":"oval","ratio":1},"ext":{}},
 {"key":"csp_TingShiJie","name":"雷蒙影视 | 🎧听书(SP)","type":3,"api":"csp_TingShiJie","searchable":1,"quickSearch":1,"filterable":0},
 {"key":"csp_QiShui","name":"雷蒙影视 | 🥤汽水(SP)","type":3,"api":"csp_QiShui","searchable":1,"quickSearch":1,"filterable":1,"changeable":0,"style":{"type":"list"},"ext":{"site":"https://app.365ting.com","danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
 {"key":"csp_KuKuMusic","name":"雷蒙影视 | 🎵库库(SP)","type":3,"api":"csp_KuKuMusic","searchable":0,"quickSearch":0,"filterable":0,"changeable":0,"style":{"type":"oval","ratio":1},"ext":{"danmu":true,"danmu_api":"https://dm.211.li/nonay"}},
